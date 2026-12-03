@@ -282,7 +282,9 @@ This makes it easy to understand and test the parking-control logic without requ
 ---
 
 ## Expected Output
-<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/23394330-3c92-4a35-b02f-eff01f570ba9" />
+<img width="1192" height="570" alt="image" src="https://github.com/user-attachments/assets/0582e33b-3d27-43cb-93d1-4b4966a170c2" />
+
+
 
 ### Initially – Both Slots Available
 
